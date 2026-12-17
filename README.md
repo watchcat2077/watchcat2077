@@ -1,10 +1,10 @@
 ## Hi, I'm Andy (Zihua) Zeng 👋
 
-Final-year **Computer Science** student at the **University of Wollongong**. I build applied AI systems end to end:
-the experiments that choose a model, and the services, data pipelines and apps that put it in front of people.
+Final-year **Computer Science** student (AI and Big Data) at the **University of Wollongong**. I build backend services
+and data pipelines, and I run the experiments that decide which model goes behind them.
 
 📍 Wollongong, NSW · full working rights in Australia<br>
-🎯 Open to **graduate programs, internships and junior roles** in software engineering, AI/ML and data<br>
+🎯 Open to **graduate and junior roles in data engineering and backend engineering**, and to data analyst roles<br>
 📫 [andy.zeng06@gmail.com](mailto:andy.zeng06@gmail.com) · [LinkedIn](https://www.linkedin.com/in/zengandy)
 
 ---
@@ -13,7 +13,8 @@ the experiments that choose a model, and the services, data pipelines and apps t
 
 **[FreshFlow](https://github.com/watchcat2077/Freshflow)** · *Java 21 · Spring Boot · Kafka Streams · LangChain4j · DDD*<br>
 Event-driven microservices for grocery retail. Kafka Streams flags stock that will expire unsold, an LLM agent proposes a
-markdown, and a deterministic margin-floor rule makes the final call. It has 4 services and 207 tests, and I wrote 107 of the 109 commits.
+markdown, and a deterministic margin-floor rule makes the final call. It has 4 services and 207 tests. I wrote the
+specifications and directed the build with Claude Code, and the sessions are logged in the repository.
 
 **PathAware**, my capstone (in progress) · *Python · FastAPI · YOLO · Flutter · PostGIS*<br>
 A phone app and server that map footpath hazards for vision-impaired pedestrians. I'm the project manager and the
@@ -28,16 +29,13 @@ beating frozen SBERT embeddings. Models were selected on a validation split, wit
 Fine-grained recognition of 196 car models. ResNet-34 reaches 90.8 % top-1 and 98.7 % top-5 accuracy, and ResNet-18
 costs about one point with half the parameters. Includes a learning-rate sweep and per-class error analysis. I was the project lead.
 
-**[Reward Register](https://github.com/watchcat2077/CSIT214-RewardRegister)** · *ProjectLibre · Function Points · COCOMO II*<br>
-As planning lead for an airline loyalty system, I built the WBS, a 29-task schedule and the resource and cost plans,
-and estimated the effort at 13.5 person-months (AUD 97k).
-
 **[ARENA Project Visualizer](https://github.com/watchcat2077/ARENA-Project-Visualizer)** · *Python OOP · unittest · matplotlib*<br>
 A command-line tool that uses multiple inheritance, singleton and decorator patterns and regex validation, with 34 unit tests.
 
 <details>
 <summary>More projects</summary>
 
+- [Reward Register](https://github.com/watchcat2077/CSIT214-RewardRegister): project planning for an airline loyalty system, with a WBS, a 29-task schedule and a COCOMO II estimate of 13.5 person-months
 - [Restaurant chain systems analysis](https://github.com/watchcat2077/Restaurant-Information-System-Analysis): system vision, stakeholders, NPV and payback, and UML models
 - [Generative AI business case for retail](https://github.com/watchcat2077/GenAI-Business-Case-for-Retail): chatbot, personalisation, fraud detection and privacy law
 
@@ -50,7 +48,8 @@ A command-line tool that uses multiple inheritance, singleton and decorator patt
 - **Hypothesis first.** I write down what I expect before an experiment runs, then measure: accuracy against model size and
   latency, recall by data slice, and robustness to blur and low light.
 - **Specs, then tests, then code.** I record design decisions as ADRs, and I enforce architecture rules with tests rather than by review.
-- **AI-assisted, and open about it.** I use AI coding assistants and document how in each repository.
+- **AI-assisted, and open about it.** I build with Claude Code under written specifications and tests. FreshFlow keeps
+  the session logs and the co-author lines, so anyone can see which part was mine and which was the agent's.
 
 ### Tech
 
